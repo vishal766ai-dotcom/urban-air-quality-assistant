@@ -16,9 +16,7 @@ function createInitialWelcomeMessage(city, profile) {
   return {
     id: 'welcome',
     role: 'assistant',
-    content: `Hello! I'm your **AeroGuardian GenAI Assistant**. 
-
-I am actively tracking ambient conditions in **${city.name}** (Current AQI: **${city.currentAQI}** - ${city.category}) with personalized defense protocols calibrated for **${profile?.label || 'Household'}**.
+    content: `Hello! I'm your **AeroGuardian GenAI Assistant**. I am actively tracking ambient conditions in **${city.name}** (Current AQI: **${city.currentAQI}** - ${city.category}) with personalized defense protocols calibrated for **${profile?.label || 'Household'}**.
 
 How can I help you today? You can choose one of the smart prompt cards below, speak with the mic, or generate a 1-click personalized daily action plan!`,
     source: 'AeroGuardian GenAI Engine',
